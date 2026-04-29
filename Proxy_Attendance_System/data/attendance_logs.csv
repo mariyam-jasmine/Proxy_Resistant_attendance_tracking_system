@@ -1,0 +1,11 @@
+student_id,student_name,timestamp,device_id,location,status
+S001,Arun,2026-04-29 09:00:00,D01,Main Gate,Normal
+S002,Bala,2026-04-29 09:05:00,D01,Main Gate,Normal
+S003,Charan,2026-04-29 09:10:00,D02,Block A,Normal
+S004,Deepak,2026-04-29 09:55:00,D05,Unknown,Suspicious
+S005,Esha,2026-04-29 09:20:00,D01,Main Gate,Normal
+S006,Farhan,2026-04-29 10:45:00,D09,Unknown,Suspicious
+S007,Gowri,2026-04-29 09:25:00,D02,Block A,Normal
+S008,Harish,2026-04-29 09:30:00,D01,Main Gate,Normal
+S009,Ishika,2026-04-29 11:10:00,D10,Unknown,Suspicious
+S010,Jeeva,2026-04-29 09:35:00,D02,Block A,Normal

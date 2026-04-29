@@ -1,0 +1,6 @@
+employee_id,name,department,registered_device,normal_efficiency,normal_focus,normal_output
+EMP001,Arun Kumar,Operations,DEV1001,85,80,90
+EMP002,Roopa,AI/ML,DEV1002,88,84,92
+EMP003,Faiyaj,Warehouse,DEV1003,78,75,82
+EMP004,Rajiv,Automation,DEV1004,82,78,86
+EMP005,Tuan,Outbound,DEV1005,80,76,84
